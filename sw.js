@@ -2,7 +2,7 @@
 // Arquivos do app: tenta a rede primeiro, para estar sempre na versão mais nova, e usa a cópia
 // guardada se a internet falhar ou demorar. As músicas baixadas ficam no IndexedDB (offline.js);
 // chamadas ao Google Drive e ao login nunca passam por aqui.
-const CACHE = 'rytmo-v35';
+const CACHE = 'rytmo-v36';
 const FONTS = 'rytmo-fonts-v1';
 const NETWORK_TIMEOUT = 4000;
 const SHELL = [
